@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App de Películas - TMDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="logo">🎬 TMDB Películas</h1>
+    <form id="form">
+      <input type="text" id="search" placeholder="Buscar película...">
+    </form>
+  </header>
+
+  <main class="grid" id="movies-container"></main>
+
+  <!-- Ventana emergente para detalles -->
+  <div class="modal" id="modal">
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

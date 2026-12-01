@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f1014;
+  color: #ffffff;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+input {
+  padding: 12px 18px;
+  border-radius: 25px;
+  border: 1px solid #333;
+  background-color: #1c1e26;
+  color: white;
+  font-size: 16px;
+  width: 300px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #01b4e4;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1c1e26;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background-color: #2a2d3a;
+}
+
+.card-info {
+  padding: 14px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.rating {
+  color: #f5c518;
+  font-weight: bold;
+}
+
+/* Spinner de carga */
+.spinner {
+  width: 45px;
+  height: 45px;
+  border: 4px solid #2a2d3a;
+  border-top-color: #01b4e4;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+  margin: 50px auto;
+  grid-column: 1 / -1;
+}
+
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+
+/* Modal de detalles */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.modal-content {
+  background: #1c1e26;
+  max-width: 700px;
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+@media (min-width: 600px) {
+  .modal-content {
+    flex-direction: row;
+  }
+  .modal-content img {
+    width: 250px;
+    height: auto;
+  }
+}
+
+.modal-body {
+  padding: 25px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #aaa;
+}
+
+.close-btn:hover {
+  color: #fff;
+}
